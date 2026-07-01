@@ -1,0 +1,68 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4CAF50">
+  <title>Lily Control</title>
+  <link rel="stylesheet" href="/control.css">
+</head>
+<body>
+  <main class="phone-shell">
+    <section class="screen active" id="homeScreen">
+      <header class="topbar">
+        <button class="icon-btn" data-action="menu" aria-label="Menú">☰</button>
+        <button class="icon-btn" data-action="notifications" aria-label="Notificaciones">🔔</button>
+      </header>
+      <section class="brand">
+        <span class="frog-mark">🐸</span>
+        <div>
+          <h1>Lily Control</h1>
+          <p>Control parental para PantanOS</p>
+        </div>
+      </section>
+      <h2>Mis Lilypads</h2>
+      <section class="device-card" id="deviceCard"></section>
+      <section class="summary-card">
+        <h3>Resumen de hoy</h3>
+        <div class="summary-grid" id="summaryGrid"></div>
+      </section>
+      <section class="alert-card" id="alertCard"></section>
+      <button class="add-btn" data-action="link">＋ Añadir Lilypad</button>
+    </section>
+
+    <section class="screen" id="deviceScreen">
+      <header class="subbar">
+        <button class="icon-btn" data-screen="home">‹</button>
+        <h2 id="deviceTitle">Lilypad</h2>
+        <button class="icon-btn" data-action="settings">⋮</button>
+      </header>
+      <section class="device-hero" id="deviceHero"></section>
+      <section class="settings-list" id="controlList"></section>
+      <button class="pause-btn" data-action="pause">⏸ Pausar Lilypad</button>
+    </section>
+
+    <section class="screen" id="activityScreen">
+      <header class="subbar">
+        <button class="icon-btn" data-screen="home">‹</button>
+        <h2>Informes de actividad</h2>
+        <button class="icon-btn" data-action="calendar">📅</button>
+      </header>
+      <nav class="period-tabs"><button class="active" data-period="today">Hoy</button><button data-period="week">7 días</button><button data-period="month">30 días</button></nav>
+      <section class="usage-card" id="usageCard"></section>
+      <section class="apps-card" id="appsCard"></section>
+      <section class="activity-feed" id="activityFeed"></section>
+    </section>
+
+    <nav class="bottom-nav">
+      <button data-screen="home" class="active">⌂<span>Inicio</span></button>
+      <button data-screen="activity">◷<span>Tiempo</span></button>
+      <button data-screen="device">⠿<span>Apps</span></button>
+      <button data-action="settings">⚙<span>Más</span></button>
+    </nav>
+  </main>
+  <div id="modalLayer" class="modal-layer hidden"></div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/control.js" type="module"></script>
+</body>
+</html>

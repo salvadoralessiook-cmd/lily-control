@@ -1,0 +1,12 @@
+﻿services:
+  - type: web
+    name: lilypad-os
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    autoDeploy: true
+    disk:
+      name: lilypad-data
+      mountPath: /opt/render/project/src/data
+      sizeGB: 1

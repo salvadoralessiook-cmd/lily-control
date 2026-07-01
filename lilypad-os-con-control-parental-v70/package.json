@@ -1,0 +1,15 @@
+{
+  "name": "lilypad-os",
+  "version": "1.0.0",
+  "description": "Lilypad OS PWA with a kid-friendly realtime pond social world.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^2.0.2",
+    "socket.io": "^4.7.5"
+  }
+}
